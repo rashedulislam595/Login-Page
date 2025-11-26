@@ -1,0 +1,95 @@
+body{
+    font-family: Arial,sans-serif;
+    background: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.form-wrapper{
+    padding: 40px 40px 35px 30px;
+    border-radius: 20px;
+    background: #e0e0e0;
+    box-shadow: inset 10px 10px 20px #b3b3b3,inset -10px -10px 20px #ffffff;
+}
+
+.form-group{
+    position: relative;
+    width: 280px;
+    margin-bottom: 30px;
+}
+.form-group input{
+    width: 100%;
+    padding: 14px 12px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    color:#333;
+    background: #e0e0e0;
+    outline: none;
+    box-shadow: inset 4px 4px 8px #b3b3b3,inset -4px -4px 8px #ffffff;
+    transition: 0.3s ease all;
+}
+.form-group input:focus {
+    box-shadow: inset 2px 2px 4px #b3b3b3, inset -2px -2px 4px #ffffff,0 0 0 2px #2ecc71;
+}
+
+.form-group label{
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    font-size: 16px;
+    color: #777;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+.form-group input:focus ~ label,
+.form-group input:valid ~ label {
+    top: -9px ;
+    left: 10px;
+    font-size: 13px;
+    color: #2ecc71;
+    background: #e0e0e0;
+    padding: 0 6px;
+    border-radius: 6px;
+    box-shadow: 2px 2px 4px #b3b3b3, -2px -2px 4px #ffffff;
+}
+.login{
+    text-align: center;
+}
+.login input{
+    background: #e0e0e0;
+    color: rgba(0, 0, 0, 0.76);
+    /* border-style: none; */
+    padding: 10px 50px;
+    box-shadow: inset 2px 2px 4px #b3b3b3,inset -2px -2px 4px #ffffff;
+    font-size: 16px;
+    border-top-color: green;
+    border-bottom-color: chartreuse;
+    border-left-color: crimson;
+    border-right-color: rgb(250, 121, 35);
+    border-radius: 5px;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius:15px ;
+}
+.login input:hover{
+    border-top-left-radius: 0px;
+    border-bottom-right-radius:0px ;
+    border-top-right-radius: 15px;
+    border-bottom-left-radius:15px ;
+    letter-spacing: 5px;
+    padding: 10px 40px;
+    color: blue;
+    border-color: blue;
+    cursor: pointer;
+}
+.login input:focus{
+    background-color: blue;
+    color: white;
+    /* border-style: none; */
+    border-radius: 10px;
+    border-color: black;
+    border-style: double;
+    border-width: 4px;
+    box-shadow: none;
+}
